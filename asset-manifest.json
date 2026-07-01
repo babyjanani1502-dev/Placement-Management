@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Placement-Management/static/css/main.09346fca.css",
+    "main.js": "/Placement-Management/static/js/main.d748905a.js",
+    "static/media/background.jpeg": "/Placement-Management/static/media/background.2370b446ce9e36569290.jpeg",
+    "index.html": "/Placement-Management/index.html",
+    "main.09346fca.css.map": "/Placement-Management/static/css/main.09346fca.css.map",
+    "main.d748905a.js.map": "/Placement-Management/static/js/main.d748905a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.09346fca.css",
+    "static/js/main.d748905a.js"
+  ]
+}
