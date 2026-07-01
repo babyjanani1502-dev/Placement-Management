@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../../React/job-portal"
+		},
+		{
+			"path": "../../../React/placement/node_modules"
+		},
+		{
+			"path": "../../../React/placement"
+		},
+		{
+			"path": "../../../React/backend"
+		}
+	],
+	"settings": {}
+}
